@@ -1,15 +1,15 @@
-## How to install PersistentRotation
+# How to install PersistentRotation
 
 You can download the latest release from [SpaceDock](http://spacedock.info/mod/447/PersistentRotation) or [Curse](https://mods.curse.com/ksp-mods/kerbal/228692-persistentrotation) or by using [CKAN](http://forum.kerbalspaceprogram.com/index.php?/topic/143140-ckan-the-comprehensive-kerbal-archive-network-v1200-6-september-2016/).
 After extracting the folder you need to put the contents of the included GameData folder into the folder with the same name inside you Kerbal Space Program folder.
 
-## How to use PersistentRotation
+# How to use PersistentRotation
 When switching to a flight scene you should already see the User Interface of PersistentRotation appear on the upper left side of the screen.
 PersistentRotation has two modes, Rotation and Momentum. You should already be able to see a corresponding button for both of them. Per default, the Rotation mode is enabled. You can see wich mode is enabled by the color of the text (green = enabled, red = disabled).
 When clicking one of the two buttons, the rest of the User Interface will only display the specific elements for that mode.
 The next part of this guide will explain both modes in detail.
 
-# Rotation Mode
+## Rotation Mode
 The rotation mode is enabled by default. It allows you to persistentley keep your vessels orientation relative to a selected reference object, no matter wether in real time, in timewarp or even when unloaded. The reference object can either be a celestial body (e.g. Kerbin) or another vessel. By default, the reference is set to none, wich means your vessel will keep an absolute orientation, as you are used to from playing the game before.
 The first button below the "Momentum" and "Rotation" buttons is the "Set Reference" button. Clicking it will result in a new User Interface appearing, wich has five buttons. These buttons are used for setting the reference for rotation to a custom value.
 
@@ -29,8 +29,8 @@ It is also necessary to know that **Reference rotation** will only work when:
 -> The magnitude of the vessel momentum is close to zero.
 -> The vessel is powered up.
 
-If those conditions are not met, the vessel will internally fall back to "Momentum mode".
+**If those conditions are not met, the vessel will internally fall back to "Momentum mode".**
 
-# Momentum Mode
+## Momentum Mode
 
 Momentum mode simulates the vessel momentum during timewarp and keeps the values persistent. The User Interface in this case only features control over the additional momentum autopilot. This means, that you can enter a desired amount of revolutions per minute and the autopilot will make the SAS rotate exactly that fast. This is useful for two reasons: First, the physics engine of Kerbal Space Program has a slight amount of "angular drag", slowing down every kind of momentum over time. Second, this can be used to build space stations that utilise the concept of artificial gravity (centrifugal force) to create a healthy Kerbin-like enviroment for their inhabitants. In the future, PersistentRotation might cooperate with life support mods to reward players for having their Kerbonauts live in such an enviroment or to punish them if not. Anyway, replaying the docking scene from the movie Interstellar is already enough of a challenge.
