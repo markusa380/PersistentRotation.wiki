@@ -1,3 +1,5 @@
+**All mods mentioned here are not required for PersistentRotation to work, but are nativeley supported!**
+
 # How to install PersistentRotation
 
 You can download the latest release from [SpaceDock](http://spacedock.info/mod/447/PersistentRotation) or [Curse](https://mods.curse.com/ksp-mods/kerbal/228692-persistentrotation) or by using [CKAN](http://forum.kerbalspaceprogram.com/index.php?/topic/143140-ckan-the-comprehensive-kerbal-archive-network-v1200-6-september-2016/).
