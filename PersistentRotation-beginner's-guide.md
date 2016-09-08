@@ -34,3 +34,8 @@ It is also necessary to know that **Reference rotation** will only work when:
 ## Momentum Mode
 
 Momentum mode simulates the vessel momentum during timewarp and keeps the values persistent. The User Interface in this case only features control over the additional momentum autopilot. This means, that you can enter a desired amount of revolutions per minute and the autopilot will make the SAS rotate exactly that fast. This is useful for two reasons: First, the physics engine of Kerbal Space Program has a slight amount of "angular drag", slowing down every kind of momentum over time. Second, this can be used to build space stations that utilise the concept of artificial gravity (centrifugal force) to create a healthy Kerbin-like enviroment for their inhabitants. In the future, PersistentRotation might cooperate with life support mods to reward players for having their Kerbonauts live in such an enviroment or to punish them if not. Anyway, replaying the docking scene from the movie Interstellar is already enough of a challenge.
+
+## The Configuration Window
+If the gear-symbol in the top right corner of the main User Interface is clicked a third User Interface will appear. Here, you can configure two aspects of the mod:
+First, you can decide wich toolbar to use to hide the User Interface: None, the Stock Toolbar or Blizzy's Toolbar.
+Second, you can choose wich reference newly launched vessels should have: None or Dynamic.
