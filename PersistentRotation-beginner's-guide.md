@@ -19,15 +19,15 @@ The third and fourth button will set your reference to the displayed body and on
 The fifth button is special: It will enable the "Dynamic" mode, wich will continuously set the vessels reference to the main body.
 
 It is also necessary to know that **Reference rotation** will only work when:
--> the Rotation mode is active.
--> SAS is enabled and set to "Hold".
--> The magnitude of the vessel momentum is close to zero.
--> The vessel is powered up.
+* the Rotation mode is active.
+* SAS is enabled and set to "Hold".
+* The magnitude of the vessel momentum is close to zero.
+* The vessel is powered up.
 
 **Absolute rotation** will only work when:
--> either SAS, MechJeb or the RemoteTech flight computer enabled
--> The magnitude of the vessel momentum is close to zero.
--> The vessel is powered up.
+* either SAS, MechJeb or the RemoteTech flight computer are enabled
+* The magnitude of the vessel momentum is close to zero.
+* The vessel is powered up.
 
 **If those conditions are not met, the vessel will internally fall back to "Momentum mode".**
 
